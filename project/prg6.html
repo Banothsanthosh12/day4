@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css variable</title>
+    <style>
+        :root{
+            --li:lightblue;
+            --bl:blueviolet;
+            --
+        }
+        body{
+            background-color: var(--bl);
+        }
+        h2{
+            border-bottom: 2px solid var(--bl);
+        }
+        .container{
+            color: lightblue;
+            background-color:var(--bl);
+            padding: 15px;
+        }
+        button{
+            background-color: var(--bl);
+            color: lightblue;
+            border: 1px solid lightblue
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>the traditional way</h1>
+    <div class="container"></div>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illum blanditiis amet natus dolores earum doloribus quae sed excepturi ad est voluptatibus iusto pariatur aliquid possimus, reprehenderit neque tempore modi numquam.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia odio exercitationem et ullam commodi repudiandae at labore eos? Corrupti quaerat saepe suscipit ad nesciunt earum laborum laudantium cumque ipsam odio.</p>
+    <p>
+        <button>yes</button>
+        <button>no</button>
+        </p>
+</body>
+</html>

@@ -1,0 +1,39 @@
+.contain{
+    display: grid;
+    /* grid-template-columns: 100px 200px 150px; */
+    /* grid-template-columns: 25% 50% 25%; */
+    /* grid-template-rows: 50% 30% 20%; */
+    grid-column: repeat(5,20%);
+    grid-row: repeat(3,40%);
+    height: 100%;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+    background-color: orange;
+    border: 2px solid black;
+    transition-delay: 2s;
+    animation-name: myanim;
+    animation-duration: 4s;
+
+}
+keyframes myanim{
+    0%{background-color: red;;}
+}
+.anim{
+        width: 100px;
+    height: 100px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+    background-color: rgb(255, 0, 34);
+    border: 2px solid rgb(0, 0, 0);
+}
+.anim:hover{
+        width: 300px;
+
+    }
+
